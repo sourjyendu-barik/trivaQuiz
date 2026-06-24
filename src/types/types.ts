@@ -7,4 +7,4 @@ export interface QuizQuestion {
   type: string;
 }
 
-export type OptionClickHandler = (selectedOption: number) => void;
+export type OptionClickHandler = (selectedOption: string) => void;
